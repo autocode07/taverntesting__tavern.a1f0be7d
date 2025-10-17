@@ -1,0 +1,14 @@
+# Install all requirements
+-e .[tests]
+
+# tests
+tox
+flask
+
+# Useful for development
+black==20.8b1
+bump2version
+pre-commit
+pygments
+twine
+wheel
