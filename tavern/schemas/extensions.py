@@ -373,7 +373,7 @@ def validate_file_spec(value, rule_obj, path):
             file_path = filespec
         elif isinstance(filespec, dict):
             valid = {"file_path", "content_type", "content_encoding"}
-            extra = set(filespec.keys()) - valid
+            extra = valid - set(filespec.keys())
             if extra:
                 raise BadSchemaError(
                     "Invalid extra keys passed to file upload block: {}".format(extra)
